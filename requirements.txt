@@ -1,0 +1,51 @@
+# NLP & LLM Fundamentals - Requirements
+# Install: pip install -r requirements.txt
+
+# Core
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# NLP Libraries
+nltk>=3.8.0
+spacy>=3.6.0
+
+# Transformers & Embeddings
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+tokenizers>=0.13.0
+torch>=2.0.0
+
+# Word Embeddings
+gensim>=4.3.0
+
+# Topic Modeling
+bertopic>=0.15.0
+
+# Keyword Extraction
+keybert>=0.7.0
+rake-nltk>=1.0.0
+
+# Vector Search
+faiss-cpu>=1.7.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Jupyter
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# Datasets
+datasets>=2.14.0
+
+# Utilities
+tqdm>=4.65.0
+rich>=13.0.0
+
+# Post-install:
+# python -m spacy download en_core_web_sm
+# python -m spacy download en_core_web_trf
+# python -m nltk.downloader punkt stopwords wordnet

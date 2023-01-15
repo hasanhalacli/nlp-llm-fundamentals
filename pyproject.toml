@@ -1,0 +1,80 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nlp-llm-fundamentals"
+version = "1.0.0"
+description = "Educational notebooks covering NLP and LLM fundamentals - from tokenization to transformers"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Hasan Halacli", email = "hasan@halacli.com" }]
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Education",
+]
+dependencies = [
+    # Core
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scikit-learn>=1.3.0",
+
+    # NLP
+    "nltk>=3.8.0",
+    "spacy>=3.6.0",
+
+    # Embeddings & Transformers
+    "transformers>=4.30.0",
+    "sentence-transformers>=2.2.0",
+    "tokenizers>=0.13.0",
+
+    # Word Embeddings
+    "gensim>=4.3.0",
+
+    # Topic Modeling
+    "bertopic>=0.15.0",
+
+    # Keyword Extraction
+    "keybert>=0.7.0",
+    "rake-nltk>=1.0.0",
+
+    # Vector Search
+    "faiss-cpu>=1.7.0",
+
+    # Visualization
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "plotly>=5.15.0",
+
+    # Jupyter
+    "jupyter>=1.0.0",
+    "ipywidgets>=8.0.0",
+
+    # Datasets
+    "datasets>=2.14.0",
+
+    # Utilities
+    "tqdm>=4.65.0",
+    "rich>=13.0.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "torch>=2.0.0",
+    "faiss-gpu>=1.7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/hasanhalacli/nlp-llm-fundamentals"
+Repository = "https://github.com/hasanhalacli/nlp-llm-fundamentals"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nlp_fundamentals"]
