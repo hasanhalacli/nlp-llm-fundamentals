@@ -1,5 +1,10 @@
 # NLP & LLM Fundamentals
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-orange.svg)](https://jupyter.org/)
+[![Hugging Face](https://img.shields.io/badge/🤗-Transformers-yellow.svg)](https://huggingface.co/transformers/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
 A comprehensive course on Natural Language Processing and Large Language Model foundations. From one-hot encoding to transformers, this repository provides hands-on Jupyter notebooks for understanding modern NLP.
 
 ## Overview
@@ -147,9 +152,9 @@ nlp-llm-fundamentals/
 
 ## Author
 
-**Hasan Halacli**
-- Website: [halacli.com](https://halacli.com)
-- GitHub: [@hasanhalacli](https://github.com/hasanhalacli)
+**Hasan Halacli** — AI Solution Architect & Technical Lead
+
+[Portfolio](https://www.halacli.com/) · [Blog](https://www.halacli.com/blog.html) · [LinkedIn](https://www.linkedin.com/in/hasan-h-326b5a171/) · [GitHub](https://github.com/hasanhalacli)
 
 ## License
 
